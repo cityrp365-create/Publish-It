@@ -22,8 +22,8 @@ export function Navbar() {
     <nav className="sticky top-0 z-40 bg-background/80 backdrop-blur-md border-b border-border/40">
       <div className="container-page flex items-center justify-between h-20">
         {/* Logo */}
-        <Link href="/" className="font-serif text-2xl font-bold tracking-tight text-foreground hover:opacity-80 transition-opacity">
-          PiedChic.
+        <Link href="/" className="hover:opacity-80 transition-opacity">
+          <img src="/images/logo.png" alt="PiedChic Logo" className="h-10 w-auto object-contain" />
         </Link>
 
         {/* Desktop Links */}
