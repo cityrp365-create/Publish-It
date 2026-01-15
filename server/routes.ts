@@ -76,7 +76,7 @@ async function seedDatabase() {
         description: "Le sabot Boston intemporel en cuir marron riche. Parfait pour toutes les occasions.",
         price: 250,
         originalPrice: 400,
-        images: ["/images/taupe_two_strap_sand_666e43b5.jpg"],
+        images: ["/images/sabot_boston_marron.png"],
         sizes: ["36", "37", "38", "39", "40", "41"],
         colors: ["Marron"],
         isFeatured: true,
