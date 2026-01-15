@@ -65,7 +65,7 @@ async function seedDatabase() {
         description: "Un sabot classique dans une teinte rose bébé douce. Confortable et élégant.",
         price: 250,
         originalPrice: 400,
-        images: ["/images/beige_clog_shoe_comf_4c38da33.jpg"],
+        images: ["/images/sabot_boston_rose_bebe.png"],
         sizes: ["36", "37", "38", "39", "40"],
         colors: ["Rose"],
         isFeatured: true,
