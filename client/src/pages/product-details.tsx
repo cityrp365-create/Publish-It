@@ -172,11 +172,7 @@ export default function ProductDetails() {
             {/* Accordion style info */}
             <div className="space-y-4 pt-4">
               <div className="flex items-center gap-3 text-sm text-muted-foreground">
-                <Check className="w-4 h-4 text-primary" /> Livraison gratuite à
-                partir de 500 DH
-              </div>
-              <div className="flex items-center gap-3 text-sm text-muted-foreground">
-                <Check className="w-4 h-4 text-primary" /> Retour sous 7 jours
+                <Check className="w-4 h-4 text-primary" /> Livraison gratuite
               </div>
             </div>
           </div>
