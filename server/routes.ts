@@ -98,7 +98,7 @@ async function seedDatabase() {
         description: "Le modèle TAZZ moderne dans un bleu profond. Plateforme élégante et confort supérieur.",
         price: 250,
         originalPrice: 400,
-        images: ["/images/dark_brown_mocha_clo_2382791f.jpg"],
+        images: ["/images/sabot_tazz_bleu.png"],
         sizes: ["38", "39", "40"],
         colors: ["Bleu"],
         isFeatured: true,
