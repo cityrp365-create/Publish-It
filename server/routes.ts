@@ -87,7 +87,7 @@ async function seedDatabase() {
         description: "L'incontournable sabot Boston en beige versatile. Un must-have pour votre garde-robe.",
         price: 250,
         originalPrice: 400,
-        images: ["/images/white_thong_sandal_e_2bbedd13.jpg"],
+        images: ["/images/sabot_boston_beige.png"],
         sizes: ["37", "38", "39"],
         colors: ["Beige"],
         isFeatured: true,
