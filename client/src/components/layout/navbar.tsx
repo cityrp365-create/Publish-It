@@ -4,7 +4,6 @@ import { Menu, ShoppingBag, X } from "lucide-react";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
-import logoImage from "@assets/generated_images/minimalist_chic_logo_for_piedchic..png";
 
 export function Navbar() {
   const { t, language, setLanguage } = useI18n();
@@ -23,8 +22,8 @@ export function Navbar() {
     <nav className="sticky top-0 z-40 bg-background/80 backdrop-blur-md border-b border-border/40">
       <div className="container-page flex items-center justify-between h-20">
         {/* Logo */}
-        <Link href="/" className="hover:opacity-80 transition-opacity">
-          <img src={logoImage} alt="PiedChic Logo" className="h-12 w-auto object-contain" />
+        <Link href="/" className="font-serif text-2xl font-bold tracking-tight text-foreground hover:opacity-80 transition-opacity">
+          PiedChic.
         </Link>
 
         {/* Desktop Links */}
