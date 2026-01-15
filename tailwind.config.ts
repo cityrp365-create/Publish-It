@@ -1,3 +1,4 @@
+
 import type { Config } from "tailwindcss";
 
 export default {
@@ -10,7 +11,24 @@ export default {
         md: ".375rem", /* 6px */
         sm: ".1875rem", /* 3px */
       },
+      fontFamily: {
+        sans: ["'DM Sans'", "sans-serif"],
+        serif: ["'Playfair Display'", "serif"],
+        mono: ["var(--font-mono)"],
+      },
       colors: {
+        beige: {
+          50: '#f9f8f6',
+          100: '#f2efeb',
+          200: '#e6dfd7',
+          300: '#d0c3b5',
+          400: '#bba291',
+          500: '#a88673',
+          600: '#8c6b5a',
+          700: '#715448',
+          800: '#5e463d',
+          900: '#4d3b36',
+        },
         // Flat / base colors (regular buttons)
         background: "hsl(var(--background) / <alpha-value>)",
         foreground: "hsl(var(--foreground) / <alpha-value>)",
@@ -81,11 +99,6 @@ export default {
           busy: "rgb(239 68 68)",
           offline: "rgb(156 163 175)",
         },
-      },
-      fontFamily: {
-        sans: ["var(--font-sans)"],
-        serif: ["var(--font-serif)"],
-        mono: ["var(--font-mono)"],
       },
       keyframes: {
         "accordion-down": {

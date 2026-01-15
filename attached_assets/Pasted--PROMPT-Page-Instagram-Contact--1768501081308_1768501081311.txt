@@ -1,0 +1,154 @@
+واخا 👍 هادي **النسخة المحدَّثة ديال الـ PROMPT** مع إضافة **Page Instagram** فـ **Contact (لتحت)**، تقدر غير **Copie / Colle** وتستعملها مباشرة 👌
+
+---
+
+## 🔹 PROMPT FINAL – Site Web PiedChic
+
+**Create a modern, elegant and mobile-first e-commerce website named “PiedChic”.**
+
+---
+
+### 🥿 Brand & Product
+
+* Brand name: **PiedChic**
+* Products: **Sabots Birkenstock for women**
+* Style: **Chic, minimalist, feminine**
+* Target audience: Women in Morocco
+* Colors: Beige, nude, white, light brown (luxury & comfort vibe)
+
+---
+
+### 🌍 Languages
+
+The website must be **multilingual** with a language switcher:
+
+* **Arabic**
+* **French**
+* **English**
+
+---
+
+### 💰 Prices
+
+* All prices must be displayed in **Moroccan Dirham (DH)**
+* Example: **299 DH – 349 DH**
+
+---
+
+### 🛒 Orders
+
+* No online payment
+* **Orders are sent via WhatsApp only**
+* WhatsApp number: **+212 619 112 272**
+* Each product page must include a **“Commander via WhatsApp”** button
+* WhatsApp message must include:
+
+  * Product name
+  * Selected size
+  * Price in DH
+
+---
+
+### ⭐ Avis Clients
+
+* Add a **Customer Reviews / Avis Clients** section
+* Include:
+
+  * Star ratings ⭐⭐⭐⭐⭐
+  * Customer names
+  * Short reviews
+* Example reviews:
+
+  * “Très confortable et livraison rapide”
+  * “Qualité excellente, je recommande”
+  * “Sabots très stylés et confortables”
+
+---
+
+### 📞 Contact (Footer & Contact Page)
+
+**Contact methods:**
+
+1. **WhatsApp**
+
+   * Number: **+212 619 112 272**
+   * WhatsApp icon
+   * Click-to-chat button
+
+2. **Instagram Page**
+
+   * Instagram icon
+   * Link:
+     👉 **[https://www.instagram.com/piedchic.ma](https://www.instagram.com/piedchic.ma)**
+   * Text example:
+
+     * *Suivez-nous sur Instagram : @piedchic.ma*
+
+❌ No email
+❌ No physical address
+
+---
+
+### 🧭 Pages & Sections
+
+1. **Home**
+
+   * Hero section with slogan
+
+     * *“PiedChic – Confort et élégance à chaque pas”*
+   * Featured products
+   * WhatsApp order CTA
+
+2. **Shop / Boutique**
+
+   * Product grid
+   * Filters: size, color, price
+   * Prices in DH
+
+3. **Product Page**
+
+   * High-quality images
+   * Product description
+   * Available sizes
+   * Price in DH
+   * “Commander via WhatsApp” button
+
+4. **Avis Clients**
+
+   * Testimonials
+   * Star ratings
+
+5. **Contact**
+
+   * WhatsApp number
+   * Instagram link
+
+---
+
+### 📱 Design & UX
+
+* Fully responsive (mobile-first)
+* Fast loading
+* Clean, feminine typography
+* Floating WhatsApp button on all pages
+* Instagram icon visible in footer
+
+---
+
+### 🎯 SEO (Morocco)
+
+* Keywords:
+
+  * Sabot Birkenstock femme Maroc
+  * Chaussures femme confort DH
+  * Sabots femme Maroc
+
+---
+
+إلى بغيت:
+
+* **نكتب ليك النصوص كاملة (AR / FR / ENG)**
+* **ندير ليك Design جاهز (Framer / Webflow / Canva)**
+* **نوجد Messages WhatsApp automatique للطلبات**
+
+قولي غير شنو بغيتي ودرتو ليك دقة بدقة 🔥👠
