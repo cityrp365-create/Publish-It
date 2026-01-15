@@ -61,59 +61,48 @@ async function seedDatabase() {
     // Seed Products
     const productsToSeed = [
       {
-        name: "Sabot Boston Beige",
-        description: "The classic Boston model in soft beige suede. Perfect for everyday comfort with a touch of luxury.",
-        price: 349,
-        originalPrice: 399,
+        name: "Sabot Boston Rose Bébé",
+        description: "Un sabot classique dans une teinte rose bébé douce. Confortable et élégant.",
+        price: 250,
+        originalPrice: 400,
         images: ["/images/beige_clog_shoe_comf_4c38da33.jpg"],
         sizes: ["36", "37", "38", "39", "40"],
+        colors: ["Rose"],
+        isFeatured: true,
+        category: "sabot"
+      },
+      {
+        name: "Sabot Boston marron",
+        description: "Le sabot Boston intemporel en cuir marron riche. Parfait pour toutes les occasions.",
+        price: 250,
+        originalPrice: 400,
+        images: ["/images/taupe_two_strap_sand_666e43b5.jpg"],
+        sizes: ["36", "37", "38", "39", "40", "41"],
+        colors: ["Marron"],
+        isFeatured: true,
+        category: "sabot"
+      },
+      {
+        name: "Sabot Boston Beige",
+        description: "L'incontournable sabot Boston en beige versatile. Un must-have pour votre garde-robe.",
+        price: 250,
+        originalPrice: 400,
+        images: ["/images/white_thong_sandal_e_2bbedd13.jpg"],
+        sizes: ["37", "38", "39"],
         colors: ["Beige"],
         isFeatured: true,
         category: "sabot"
       },
       {
-        name: "Arizona Taupe",
-        description: "Timeless Arizona two-strap design in versatile taupe. Adjustable straps for a custom fit.",
-        price: 299,
-        originalPrice: null,
-        images: ["/images/taupe_two_strap_sand_666e43b5.jpg"],
-        sizes: ["36", "37", "38", "39", "40", "41"],
-        colors: ["Taupe"],
-        isFeatured: true,
-        category: "sabot"
-      },
-      {
-        name: "Gizeh White",
-        description: "Elegant Gizeh thong sandal in crisp white. A minimalist choice for summer days.",
-        price: 329,
-        originalPrice: 379,
-        images: ["/images/white_thong_sandal_e_2bbedd13.jpg"],
-        sizes: ["37", "38", "39"],
-        colors: ["White"],
-        isFeatured: false,
-        category: "sandale"
-      },
-      {
-        name: "Sabot Boston Mocha",
-        description: "Dark mocha suede Boston sabots. Deep, rich color perfect for autumn and winter transitions.",
-        price: 349,
-        originalPrice: null,
+        name: "Sabot TAZZ bleu",
+        description: "Le modèle TAZZ moderne dans un bleu profond. Plateforme élégante et confort supérieur.",
+        price: 250,
+        originalPrice: 400,
         images: ["/images/dark_brown_mocha_clo_2382791f.jpg"],
         sizes: ["38", "39", "40"],
-        colors: ["Mocha"],
-        isFeatured: false,
-        category: "sabot"
-      },
-       {
-        name: "Madrid Big Buckle",
-        description: "Single strap Madrid model featuring an elegant large buckle.",
-        price: 399,
-        originalPrice: 449,
-        images: ["/images/single_strap_sandal__e64c0c8e.jpg"],
-        sizes: ["36", "37", "38", "39"],
-        colors: ["Cognac"],
+        colors: ["Bleu"],
         isFeatured: true,
-        category: "sandale"
+        category: "sabot"
       }
     ];
 
